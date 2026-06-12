@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 100px; }
+    input, button { padding: 10px; font-size: 16px; }
+    #success { display:none; color: green; margin-top:20px; }
+  </style>
+</head>
+<body>
+
+<h2>Register Now</h2>
+<input type="text" placeholder="Enter ID">
+<br><br>
+<button onclick="register()">Register</button>
+
+<div id="success">✅ You have been successfully registered!</div>
+
+<script>
+function register() {
+  document.getElementById("success").style.display = "block";
+}
+</script>
+
+</body>
+</html>
